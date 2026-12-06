@@ -1,0 +1,1 @@
+{"meta":{"description":"Scans every file the agent writes or edits before it lands on disk. PASS lets it through, WARN asks you, FAIL blocks it and shows the findings.","title":"AI Code Security Gate"}}

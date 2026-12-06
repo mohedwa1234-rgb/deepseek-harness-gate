@@ -1,0 +1,11 @@
+# Inserts the AI Code Security Gate hook into the current DSH profile.
+# The gate API key is intentionally EMPTY here: add your own key in your
+# profile's cordis.patch.yml (see README) — never commit a real key.
+- insert:
+    - id: gate
+      name: deepseek-harness-gate
+      config:
+        apiKey: ''
+        gateUrl: https://ai-code-security-gate.onrender.com
+        failOpen: false
+        timeoutMs: 15000
